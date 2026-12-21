@@ -2,6 +2,18 @@
 
 Agent tooling, MCP servers, and an open dataset of the biggest IPOs since 1996. On Reddit as u/Think-Investment-557.
 
+## WildBots research
+
+I founded [WildBots](https://wildbots.dev/founder/) to study the traces AI agents leave on the public web.
+
+[MIT ASKCOS investigation](https://wildbots.dev/investigations/mit-askcos/) — On 12 December 2026, I reported automated activity to the ASKCOS team at MIT. An independent investigation later cited nine records. WildBots had flagged all nine and linked eight to ASKCOS.
+
+[What did the web remember?](https://wildbots.dev/investigations/what-did-the-web-remember/) — Across 37 study entries, WildBots found nine matches to public records and three additional leads.
+
+[Agent Activity Graph](https://wildbots.dev/agent-activity-graph/) — Explore 17 connections between study entries, with evidence and limits for each one.
+
+[All WildBots research publications](https://wildbots.dev/publications/)
+
 ## Anthropic IPO: day-one forecast, made before pricing
 
 On 2026-11-16, two days before Anthropic set its IPO price and three days before ANT started trading on Nasdaq, I published and registered this forecast: **ANT closes its first trading day +15% to +25% above the IPO price.** I built it from 60 IPOs that raised $5B or more since 1996.
