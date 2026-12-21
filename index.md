@@ -1,6 +1,6 @@
 # ithiria894
 
-Agent tooling, MCP servers, and an open dataset of the biggest IPOs since 1996. On Reddit as u/Think-Investment-557.
+Agent tooling, MCP servers, and an open dataset of the biggest IPOs since 1996.
 
 ## WildBots research
 
@@ -47,7 +47,6 @@ Most analysts only said ANT would "pop". The only analyst I found who put a numb
 - [Kaggle notebook that reruns the main results](https://www.kaggle.com/code/ithiria894/mega-ipos-who-makes-money-on-day-one)
 - [Same data on Hugging Face](https://huggingface.co/datasets/ithiria894/mega-ipos-1996-2026)
 - [Write-up on dev.to](https://dev.to/ithiria894/i-registered-a-forecast-for-anthropics-ipo-before-it-priced-day-one-closed-inside-the-range-3n8g)
-- [Discussion on r/Anthropic](https://www.reddit.com/r/Anthropic/comments/1xxhq8d/)
 
 ## Other things I made
 
@@ -55,6 +54,6 @@ Most analysts only said ANT would "pop". The only analyst I found who put a numb
 - [Claude Code Organizer](https://github.com/mcpware/claude-code-organizer): manages Claude Code memories, skills, MCP servers and config
 - [Writing on dev.to](https://dev.to/ithiria894)
 
-Elsewhere: [GitHub](https://github.com/ithiria894) · [Kaggle](https://www.kaggle.com/ithiria894) · [X](https://x.com/ithiria894) · [dev.to](https://dev.to/ithiria894) · [Reddit](https://www.reddit.com/user/Think-Investment-557/) · [OSF](https://osf.io/gvnu7/)
+Elsewhere: [GitHub](https://github.com/ithiria894) · [Kaggle](https://www.kaggle.com/ithiria894) · [X](https://x.com/ithiria894) · [dev.to](https://dev.to/ithiria894) · [OSF](https://osf.io/gvnu7/)
 
 Statistical forecast only, not investment advice. No affiliation with Anthropic or its underwriters. Updated 2026-11-19.
