@@ -48,27 +48,41 @@
   "sameAs": ["https://github.com/ithiria894/anthropic-ipo-prediction-2026", "https://doi.org/10.5281/zenodo.24280302", "https://huggingface.co/datasets/ithiria894/mega-ipos-1996-2026"]
 }
 </script>
-<style>
-body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1a1a1a}
-h1{font-size:28px;margin-bottom:4px}h2{font-size:21px;margin-top:36px}
-table{border-collapse:collapse;margin:12px 0}td{border-bottom:1px solid #ddd;padding:6px 12px 6px 0}
-a{color:#0b57d0}.muted{color:#555}
-</style>
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/yrsa.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/folio.css">
 </head>
-<body>
-<h1>ithiria894</h1>
-<p class="muted">Agent tooling, MCP servers, and an open dataset of the biggest IPOs since 1996. On Reddit as u/Think-Investment-557.</p>
-
+<body id="top">
+<a class="skip" href="#wildbots">Skip to research</a>
+<header>
+<a class="brand" href="#top" aria-label="ithiria894 home"><img src="/assets/mark.svg" width="30" height="30" alt="">ithiria894</a>
+<nav aria-label="Sections"><a href="#wildbots">Research</a><a href="#forecast">Forecast</a><a href="#tools">Tools</a></nav>
+<a class="github" href="https://github.com/ithiria894">GitHub ↗</a>
+</header>
+<main>
+<div class="hero">
+<div class="bio">
+<p class="label">Independent research &amp; open data</p>
+<h1>ithiria<span>894</span></h1>
+<p class="description">Agent tooling, MCP servers, and an open dataset of the biggest IPOs since 1996.</p>
+</div>
+<img class="map" src="/assets/contours.svg" width="600" height="370" alt="">
+</div>
 <section id="wildbots">
-<h2>WildBots research</h2>
-<p>I founded <a rel="me" href="https://wildbots.dev/founder/">WildBots</a> to study the traces AI agents leave on the public web.</p>
-<p><a href="https://wildbots.dev/investigations/mit-askcos/">MIT ASKCOS investigation</a> — On 12 December 2026, I reported automated activity to the ASKCOS team at MIT. An independent investigation later cited nine records. WildBots had flagged all nine and linked eight to ASKCOS.</p>
-<p><a href="https://wildbots.dev/investigations/what-did-the-web-remember/">What did the web remember?</a> — Across 37 study entries, WildBots found nine matches to public records and three additional leads.</p>
-<p><a href="https://wildbots.dev/agent-activity-graph/">Agent Activity Graph</a> — Explore 17 connections between study entries, with evidence and limits for each one.</p>
-<p><a href="https://wildbots.dev/publications/">All WildBots research publications</a></p>
+<div class="aside"><span class="label">01 &nbsp; / &nbsp; Research</span>
+<h2>WildBots</h2>
+<p>I founded <a href="https://wildbots.dev/founder/" rel="me">WildBots</a> to study the traces AI agents leave on the public web.</p>
+<a class="more" href="https://wildbots.dev/publications/">All WildBots research publications ↗</a></div>
+<div class="stories"><article><h3><a href="https://wildbots.dev/investigations/mit-askcos/">MIT ASKCOS investigation</a></h3><p>On 12 December 2026, I reported automated activity to the ASKCOS team at MIT. An independent investigation later cited nine records. WildBots had flagged all nine and linked eight to ASKCOS.</p></article>
+<article><h3><a href="https://wildbots.dev/investigations/what-did-the-web-remember/">What did the web remember?</a></h3><p>Across 37 study entries, WildBots found nine matches to public records and three additional leads.</p></article>
+<article><h3><a href="https://wildbots.dev/agent-activity-graph/">Agent Activity Graph</a></h3><p>Explore 17 connections between study entries, with evidence and limits for each one.</p></article>
+</div>
 </section>
-
-<h2>Anthropic IPO: day-one forecast, made before pricing</h2>
+<section id="forecast">
+<div class="aside"><span class="label">02 &nbsp; / &nbsp; Forecast</span>
+<h2>Anthropic IPO</h2><p>Day-one forecast, made before pricing</p>
+<nav class="local" aria-label="Forecast references"><a href="#comparison">Other forecasts ↓</a><a href="#proof">Proof of the date ↓</a><a href="#data">Data ↓</a></nav></div>
+<div class="report">
 <p>On 2026-11-16, two days before Anthropic set its IPO price and three days before ANT started trading on Nasdaq, I published and registered this forecast: <strong>ANT closes its first trading day +15% to +25% above the IPO price.</strong> I built it from 60 IPOs that raised $5B or more since 1996.</p>
 <table>
 <tr><td>Final IPO price (SEC 424B4, filed 2026-11-19)</td><td>$83.00</td></tr>
@@ -78,36 +92,34 @@ a{color:#0b57d0}.muted{color:#555}
 </table>
 <p>The report also said "Don't chase it on day one." The first trade was $111.50, 34% above the IPO price. Anyone who bought that first trade was down 12.9% at the close.</p>
 <p>A second forecast is still open: the highest price of the first 60 trading days comes on or before trading day 10. It gets scored after trading day 60.</p>
-
-<h2>How did other forecasts do?</h2>
-<p>Most analysts only said ANT would "pop". The only analyst I found who put a number on it before the $83 price was public was Renaissance Capital's Matthew Kennedy, who said $100 at the close (+20.5%). That was close. The markets were close too: ANT perps on Hyperliquid traded near $98, and Polymarket's favorite bracket was "up 10% to 20%". What I haven't found anywhere else is a range set against the final IPO price, registered before anyone knew that price. <a href="https://github.com/ithiria894/anthropic-ipo-prediction-2026/tree/main/others_forecasts">Full list with quotes and links</a>.</p>
-
-<h2>Proof of the date</h2>
-<ul>
+<h3 id="comparison">How did other forecasts do?</h3><p>Most analysts only said ANT would "pop". The only analyst I found who put a number on it before the $83 price was public was Renaissance Capital's Matthew Kennedy, who said $100 at the close (+20.5%). That was close. The markets were close too: ANT perps on Hyperliquid traded near $98, and Polymarket's favorite bracket was "up 10% to 20%". What I haven't found anywhere else is a range set against the final IPO price, registered before anyone knew that price. <a href="https://github.com/ithiria894/anthropic-ipo-prediction-2026/tree/main/others_forecasts">Full list with quotes and links</a>.</p>
+<h3 id="proof">Proof of the date</h3><ul>
 <li><a href="https://osf.io/pbkf5/">OSF registration osf.io/pbkf5</a>, registered 2026-11-16 12:14 UTC. An OSF registration can't be edited or deleted.</li>
 <li><a href="https://doi.org/10.5281/zenodo.24280302">Zenodo DOI 10.5281/zenodo.24280302</a>, published 2026-11-16.</li>
 <li><a href="https://github.com/ithiria894/anthropic-ipo-prediction-2026">GitHub repo with the report, data and code</a>. Forecast commit a62ec69, 2026-11-16 12:01 UTC.</li>
 <li><a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">SEC 424B4 with the $83.00 IPO price</a></li>
 <li><a href="https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai/">CBS News on the first day of trading</a></li>
 </ul>
-
-<h2>Data</h2>
-<ul>
+<h3 id="data">Data</h3><ul>
 <li><a href="https://www.kaggle.com/datasets/ithiria894/mega-ipos-1996-2026-day-one-first-60-days">Kaggle dataset: Mega-IPOs 1996-2026, day one and first 60 days</a> (CC BY 4.0)</li>
 <li><a href="https://www.kaggle.com/code/ithiria894/mega-ipos-who-makes-money-on-day-one">Kaggle notebook that reruns the main results</a></li>
 <li><a href="https://huggingface.co/datasets/ithiria894/mega-ipos-1996-2026">Same data on Hugging Face</a></li>
 <li><a href="https://dev.to/ithiria894/i-registered-a-forecast-for-anthropics-ipo-before-it-priced-day-one-closed-inside-the-range-3n8g">Write-up on dev.to</a></li>
 <li><a href="https://www.reddit.com/r/Anthropic/comments/1xxhq8d/">Discussion on r/Anthropic</a></li>
 </ul>
-
-<h2>Other things I made</h2>
-<ul>
-<li><a href="https://github.com/agents-io/PokeClaw">PokeClaw</a>: an on-device phone agent that runs a local LLM</li>
-<li><a href="https://github.com/mcpware/claude-code-organizer">Claude Code Organizer</a>: manages Claude Code memories, skills, MCP servers and config</li>
-<li><a href="https://dev.to/ithiria894">Writing on dev.to</a></li>
-</ul>
-
-<p class="muted">Elsewhere: <a href="https://github.com/ithiria894">GitHub</a> · <a href="https://www.kaggle.com/ithiria894">Kaggle</a> · <a href="https://x.com/ithiria894">X</a> · <a href="https://dev.to/ithiria894">dev.to</a> · <a href="https://www.reddit.com/user/Think-Investment-557/">Reddit</a> · <a href="https://osf.io/gvnu7/">OSF</a></p>
 <p class="muted">Statistical forecast only, not investment advice. No affiliation with Anthropic or its underwriters. Updated 2026-11-19.</p>
+</div>
+</section>
+<section id="tools">
+<div class="aside"><span class="label">03 &nbsp; / &nbsp; Tools</span><h2>Other things I made</h2></div>
+<div class="projects"><ul>
+<li><a href="https://github.com/agents-io/PokeClaw">PokeClaw</a>an on-device phone agent that runs a local LLM</li>
+<li><a href="https://github.com/mcpware/claude-code-organizer">Claude Code Organizer</a>manages Claude Code memories, skills, MCP servers and config</li>
+<li><a href="https://dev.to/ithiria894">Writing on dev.to</a></li>
+</ul></div>
+</section>
+</main>
+<footer id="elsewhere"><div><span class="label">Elsewhere</span><p><a href="https://github.com/ithiria894">GitHub</a> · <a href="https://www.kaggle.com/ithiria894">Kaggle</a> · <a href="https://x.com/ithiria894">X</a> · <a href="https://dev.to/ithiria894">dev.to</a> · <a href="https://www.reddit.com/user/Think-Investment-557/">Reddit</a> · <a href="https://osf.io/gvnu7/">OSF</a></p>
+<p class="muted">On Reddit as u/Think-Investment-557.</p></div><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
